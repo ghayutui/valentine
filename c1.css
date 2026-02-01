@@ -1,0 +1,70 @@
+body {
+  background-color: rgb(237, 160, 206);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cont {
+    width: 500px;
+    height: 500px;          /* adjust as needed */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border: 2px solid aliceblue;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;  /* stack children vertically */
+    align-items: center;
+    position: relative;
+
+    padding: 10px;
+
+    justify-content: space-between; /* key: space between top content and footer */
+}
+
+
+#demo {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 10px 0;
+}
+
+#image img {
+  max-height: 100px;
+}
+
+.gif img {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+#buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  width: 60%;  /* buttons centered and spaced */
+}
+
+.bt1 {
+  background-color: rgb(214, 95, 115);
+  border-radius: 10px;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  position: relative;
+}
+
+.foott {
+  margin-top: 20px;
+  font-size: 14px;
+  color: gray;
+}
+#loveGif {
+    display: none;   /* hidden at first */
+}
